@@ -1,0 +1,13 @@
+{
+  "id": "mangago",
+  "name": "Mangago",
+  "description": "Mangago is a manga provider for manga, manhwa and webtoons.",
+  "notes": "What's new in 1.0.0\n• First version: search with alternative titles and covers, chapter lists and page lists from mangago.me.\n• Re-uploads of a chapter (e.g. \"[Better Quality]\") show once, as the newest upload.\n• Some pages on Mangago are stored scrambled (cut into shuffled tiles that only its own website reassembles). Those pages are left out of the chapter and named in the log; this mostly affects big licensed series. Manhwa, webtoons and user uploads are rarely affected.",
+  "manifestURI": "https://raw.githubusercontent.com/meowmingo/Mangago/main/manifest.json",
+  "version": "1.0.0",
+  "author": "Meo",
+  "type": "manga-provider",
+  "language": "typescript",
+  "lang": "en",
+  "payloadURI": "https://raw.githubusercontent.com/meowmingo/Mangago/main/provider.ts"
+}
